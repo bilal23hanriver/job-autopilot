@@ -1,0 +1,32 @@
+{
+  "name": "job-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Review-then-apply job hunting pipeline for frontend roles",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "jp": "node --enable-source-maps dist/cli.js",
+    "login": "npm run build && node dist/cli.js login",
+    "collect": "npm run build && node dist/cli.js collect",
+    "digest": "npm run build && node dist/cli.js digest",
+    "tailor": "npm run build && node dist/cli.js tailor",
+    "apply": "npm run build && node dist/cli.js apply",
+    "status": "npm run build && node dist/cli.js status",
+    "daily": "npm run build && node dist/cli.js collect && node dist/cli.js digest",
+    "test": "npm run build && node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "dotenv": "^17.2.3",
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "typescript": "^5.9.3"
+  }
+}

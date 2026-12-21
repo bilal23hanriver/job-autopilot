@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "firstName": "Your",
+    "lastName": "Name",
+    "fullName": "Your Name",
+    "email": "you@example.com",
+    "phone": "+91 0000000000",
+    "phoneCountryCode": "+91",
+    "phoneNational": "0000000000",
+    "location": "Udaipur, Rajasthan, India",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "github": "",
+    "linkedin": "",
+    "portfolio": "",
+    "headline": "Senior Frontend Developer | React.js & Next.js"
+  },
+  "work": {
+    "yearsExperience": 6,
+    "currentTitle": "Senior Frontend Developer",
+    "currentCompany": "Hanriver Technology",
+    "noticePeriodDays": 30,
+    "noticePeriodText": "30 days",
+    "willingToRelocate": true,
+    "openToRemote": true,
+    "preferredLocations": [
+      "Remote",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Delhi NCR",
+      "Udaipur",
+      "Jaipur"
+    ],
+    "workAuthIndia": "Indian citizen, no sponsorship required in India",
+    "workAuthUS": "Not authorized to work in the US without sponsorship",
+    "workAuthEU": "Not authorized to work in the EU without sponsorship",
+    "requiresSponsorship": true,
+    "earliestStart": "30 days from offer"
+  },
+  "compensation": {
+    "currency": "INR",
+    "disclosePolicy": "range",
+    "expectedRangeINR": "",
+    "expectedRangeUSD": "",
+    "note": "Leave the range fields empty to have autofill skip salary questions and flag them for you to answer manually."
+  },
+  "skills": {
+    "core": [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "ES6+",
+      "Redux",
+      "Redux Toolkit",
+      "Context API",
+      "React Hooks",
+      "HTML5",
+      "CSS3",
+      "SASS",
+      "SCSS",
+      "Tailwind CSS",
+      "Material UI",
+      "Ant Design",
+      "Bootstrap"
+    ],
+    "secondary": [
+      "Node.js",
+      "Laravel",
+      "REST API",
+      "Axios",
+      "GraphQL",
+      "NextAuth.js",
+      "OAuth 2.0",
+      "JWT",
+      "SignalR",
+      "SSR",
+      "SSG",
+      "ISR",
+      "code splitting",
+      "lazy loading",
+      "SEO",
+      "Core Web Vitals",
+      "PWA",
+      "responsive design",
+      "accessibility",
+      "WCAG",
+      "cross-browser"
+    ],
+    "tooling": [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "Webpack",
+      "Vite",
+      "npm",
+      "pnpm",
+      "Jest",
+      "React Testing Library",
+      "Playwright",
+      "Storybook",
+      "ESLint",
+      "Prettier",
+      "CI/CD",
+      "Docker",
+      "Microsoft Azure",
+      "Vercel",
+      "AWS"
+    ],
+    "learning": [
+      "Go",
+      "Golang"
+    ],
+    "negative": [
+      "Angular",
+      "Vue",
+      "Svelte",
+      "WordPress",
+      "PHP developer",
+      "Java developer",
+      ".NET developer",
+      "QA engineer",
+      "manual testing",
+      "data scientist",
+      "DevOps engineer",
+      "Android developer",
+      "iOS developer",
+      "Flutter",
+      "intern",
+      "fresher",
+      "unpaid"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Hanriver Technology",
+      "title": "Senior Frontend Developer",
+      "start": "Sep 2025",
+      "end": "Present",
+      "current": true,
+      "stack": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Azure"
+      ],
+      "bullets": [
+        "Led frontend development across three enterprise products - Mobigen (AI platform), Ulsan LMS, and Surfing Bear learning platform.",
+        "Architected scalable frontend systems using React.js, Next.js, and TypeScript for enterprise-grade applications.",
+        "Enforced code quality through code reviews, reusable component libraries, and clean-architecture practices.",
+        "Accelerated page load speed and improved UX by implementing SSR, lazy loading, and code splitting.",
+        "Partnered with backend and AI teams to deliver seamless API integrations and data-driven features.",
+        "Built Playwright-based browser automation for end-to-end coverage of critical user journeys.",
+        "Deployed and maintained frontend applications on Microsoft Azure.",
+        "Mentored junior developers and established consistent coding standards across the team."
+      ]
+    },
+    {
+      "company": "SellCraft Global Solutions",
+      "title": "Senior Frontend Developer",
+      "start": "Jan 2025",
+      "end": "Mar 2025",
+      "current": false,
+      "stack": [
+        "React.js",
+        "Redux"
+      ],
+      "bullets": [
+        "Led development of the NDSOM trading platform supporting secondary-market operations.",
+        "Engineered an optimized UI using advanced React rendering techniques.",
+        "Integrated APIs to ensure data consistency and system reliability.",
+        "Strengthened scalability through Redux-based state management."
+      ]
+    },
+    {
+      "company": "Burak Information & Technologies",
+      "title": "Senior Software Engineer",
+      "start": "2023",
+      "end": "Jan 2025",
+      "current": false,
+      "stack": [
+        "React.js",
+        "Next.js",
+        "Laravel",
+        "Azure"
+      ],
+      "bullets": [
+        "Built full-stack applications end to end using React.js, Next.js, and Laravel.",
+        "Delivered complete solutions spanning design, development, and deployment.",
+        "Diagnosed and resolved performance bottlenecks, improving system efficiency.",
+        "Deployed and maintained frontend applications on Microsoft Azure."
+      ]
+    },
+    {
+      "company": "Sonic E-Solution",
+      "title": "Senior Software Engineer",
+      "start": "2022",
+      "end": "2023",
+      "current": false,
+      "stack": [
+        "React.js",
+        "Next.js"
+      ],
+      "bullets": [
+        "Improved SEO and site performance through an optimized frontend architecture.",
+        "Managed the full application lifecycle, ensuring scalability and stability."
+      ]
+    },
+    {
+      "company": "Sonic E-Solution",
+      "title": "Junior Software Engineer",
+      "start": "2020",
+      "end": "2022",
+      "current": false,
+      "stack": [
+        "JavaScript",
+        "React.js"
+      ],
+      "bullets": [
+        "Developed responsive, cross-browser-compatible web applications.",
+        "Collaborated with cross-functional teams to deliver high-quality frontend solutions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Surfing Bear AI",
+      "stack": "Next.js",
+      "blurb": "AI-powered resume optimization and learning platform."
+    },
+    {
+      "name": "Mobigen AI",
+      "stack": "Next.js",
+      "blurb": "Generative-AI conversational platform."
+    },
+    {
+      "name": "Ulsan LMS",
+      "stack": "Next.js",
+      "blurb": "Enterprise learning management platform."
+    },
+    {
+      "name": "NDSOM",
+      "stack": "React.js",
+      "blurb": "Secondary-market trading platform."
+    },
+    {
+      "name": "Sedar Global",
+      "stack": "Next.js",
+      "blurb": "E-commerce storefront."
+    },
+    {
+      "name": "Asset Track",
+      "stack": "Next.js + Laravel",
+      "blurb": "Full-stack asset management application."
+    },
+    {
+      "name": "Job Portal",
+      "stack": "Next.js + Laravel",
+      "blurb": "Full-stack recruitment platform."
+    },
+    {
+      "name": "Doctor Plaza",
+      "stack": "React.js",
+      "blurb": "Healthcare appointment application."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "school": "MLSU University, Udaipur",
+      "year": "2020",
+      "result": "First Class"
+    }
+  ],
+  "assets": {
+    "resumePdf": "assets/Bilal-Mansuri-Frontend-Resume.pdf",
+    "resumeDocx": "assets/Bilal-Mansuri-Frontend-Resume.docx"
+  },
+  "formAnswers": {
+    "How did you hear about us?": "Company careers page",
+    "Are you legally authorized to work in India?": "Yes",
+    "Will you now or in the future require sponsorship?": "Yes, outside India",
+    "Are you willing to relocate?": "Yes",
+    "Notice period": "30 days",
+    "Years of React experience": "6",
+    "Years of frontend experience": "6",
+    "Preferred work model": "Remote or hybrid",
+    "Do you have a portfolio?": "https://github.com/bilalmansuri"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_note": "Verified 2026-12-21. Dropped: greenhouse/notion, greenhouse/doordash, greenhouse/retool, greenhouse/benchling, greenhouse/razorpay, greenhouse/postman, greenhouse/browserstack, greenhouse/hasura, greenhouse/chargebee, greenhouse/atlan, greenhouse/clevertap, greenhouse/whatfix, greenhouse/innovaccer, greenhouse/mindtickle, greenhouse/freshworks, greenhouse/zeta, greenhouse/sprinklr, greenhouse/amagi, greenhouse/darwinbox, lever/netflix, lever/plaid, lever/lattice, lever/mixpanel, lever/segment, lever/flexport, lever/attentive, lever/kandji, lever/clipboardhealth, lever/zerodha, lever/groww, lever/slice, lever/jupiter, lever/khatabook, lever/sharechat, lever/exotel, lever/leadsquared, lever/nutanix, ashby/anthropic, ashby/cursor, ashby/zepto, ashby/rippling, ashby/dub, ashby/liveblocks, ashby/trigger",
+  "greenhouse": [
+    "stripe",
+    "figma",
+    "databricks",
+    "gitlab",
+    "cloudflare",
+    "instacart",
+    "reddit",
+    "discord",
+    "asana",
+    "brex",
+    "ramp",
+    "airtable",
+    "robinhood",
+    "affirm"
+  ],
+  "lever": [
+    "cred",
+    "meesho"
+  ],
+  "ashby": [
+    "linear",
+    "deel",
+    "vanta",
+    "replit",
+    "openai",
+    "supabase",
+    "resend",
+    "warp",
+    "neon",
+    "clerk"
+  ]
+}

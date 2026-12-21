@@ -1,0 +1,209 @@
+{
+  "titles": [
+    "frontend developer",
+    "front end developer",
+    "front-end developer",
+    "frontend engineer",
+    "front end engineer",
+    "front-end engineer",
+    "react developer",
+    "react.js developer",
+    "reactjs developer",
+    "react engineer",
+    "react native web",
+    "next.js developer",
+    "nextjs developer",
+    "next js developer",
+    "ui developer",
+    "ui engineer",
+    "web developer",
+    "javascript developer",
+    "typescript developer",
+    "senior frontend developer",
+    "senior frontend engineer",
+    "sde 2 frontend",
+    "sde ii frontend",
+    "software engineer frontend",
+    "full stack developer react",
+    "fullstack engineer react"
+  ],
+  "titleBlocklist": [
+    "intern",
+    "internship",
+    "fresher",
+    "trainee",
+    "graduate programme",
+    "angular",
+    "vue",
+    "svelte",
+    "wordpress",
+    "shopify expert",
+    "android",
+    "ios",
+    "flutter",
+    "react native developer",
+    "qa",
+    "sdet",
+    "test engineer",
+    "manual tester",
+    "devops",
+    "sre",
+    "data engineer",
+    "data scientist",
+    "ml engineer",
+    "backend developer",
+    "backend engineer",
+    "java developer",
+    ".net developer",
+    "php developer",
+    "python developer",
+    "salesforce",
+    "sharepoint",
+    "sap",
+    "unpaid",
+    "commission only",
+    "principal",
+    "director",
+    "vp ",
+    "head of engineering",
+    "architect only"
+  ],
+  "seniorityFloorYears": 2,
+  "seniorityCeilingYears": 10,
+  "locations": {
+    "india": [
+      "India",
+      "Bengaluru",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Gurgaon",
+      "Gurugram",
+      "Noida",
+      "Delhi",
+      "Mumbai",
+      "Chennai",
+      "Jaipur",
+      "Udaipur",
+      "Ahmedabad",
+      "Kolkata",
+      "Indore"
+    ],
+    "remoteIndia": [
+      "Remote India",
+      "Work from home",
+      "Anywhere in India"
+    ],
+    "remoteGlobal": [
+      "Remote",
+      "Remote - Global",
+      "Worldwide",
+      "Remote EMEA",
+      "Remote APAC",
+      "Remote US"
+    ],
+    "relocation": [
+      "Dubai",
+      "UAE",
+      "Abu Dhabi",
+      "Singapore",
+      "Seoul",
+      "South Korea",
+      "Japan",
+      "Tokyo",
+      "Berlin",
+      "Amsterdam",
+      "Netherlands",
+      "Germany",
+      "Canada",
+      "Toronto",
+      "Australia",
+      "Sydney"
+    ]
+  },
+  "enabledLocationGroups": [
+    "india",
+    "remoteIndia",
+    "remoteGlobal",
+    "relocation"
+  ],
+  "boards": {
+    "greenhouse": {
+      "enabled": true
+    },
+    "lever": {
+      "enabled": true
+    },
+    "ashby": {
+      "enabled": true
+    },
+    "linkedin": {
+      "enabled": true,
+      "requiresLogin": true,
+      "geoIds": [
+        "102713980"
+      ],
+      "keywords": [
+        "react developer",
+        "frontend developer",
+        "next.js developer"
+      ]
+    },
+    "naukri": {
+      "enabled": true,
+      "requiresLogin": true,
+      "keywords": [
+        "react js",
+        "frontend developer",
+        "next js"
+      ]
+    },
+    "indeed": {
+      "enabled": true,
+      "requiresLogin": false,
+      "domain": "in.indeed.com",
+      "keywords": [
+        "react developer",
+        "frontend developer"
+      ]
+    },
+    "instahyre": {
+      "enabled": true,
+      "requiresLogin": true,
+      "keywords": [
+        "frontend",
+        "react"
+      ]
+    },
+    "cutshort": {
+      "enabled": true,
+      "requiresLogin": true,
+      "keywords": [
+        "reactjs",
+        "frontend"
+      ]
+    }
+  },
+  "scoring": {
+    "minScoreToSurface": 45,
+    "minScoreToAutoTailor": 65,
+    "weights": {
+      "coreSkill": 10,
+      "secondarySkill": 3,
+      "toolingSkill": 2,
+      "titleExact": 25,
+      "titlePartial": 12,
+      "remoteBonus": 8,
+      "indiaBonus": 6,
+      "freshPostingBonus": 10,
+      "negativeSkill": -12,
+      "blockedTitle": -100,
+      "seniorityMismatch": -20,
+      "noSponsorship": -35
+    },
+    "requireTitleRelevance": true,
+    "offTitleCap": 20
+  },
+  "maxTailorPerRun": 15,
+  "postingMaxAgeDays": 21
+}

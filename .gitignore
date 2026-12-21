@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+data/
+output/
+config/profile.json
+.browser-profile/
+assets/*.pdf
+assets/*.docx
